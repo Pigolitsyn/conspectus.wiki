@@ -1,1 +1,0 @@
-I will publish links to download conspectus here.
