@@ -1,1 +1,1 @@
-Welcome to the conspectus wiki!
+To download files go to https://github.com/Pigolitsyn/conspectus/wiki/Links-to-download.
